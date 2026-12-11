@@ -1,176 +1,107 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=26&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&height=70&lines=louismrtg%40system%3A~%24+whoami;D%C3%A9veloppeur+Full-Stack+%7C+Cybers%C3%A9curit%C3%A9;Infrastructure+%7C+Cartographie+%7C+Automatisation" alt="Terminal animation" />
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1e1e2e?style=for-the-badge&logo=googlechrome&logoColor=22D3EE)](https://lm.fr.eu.org)
-[![WazeEditor](https://img.shields.io/badge/WAZEEDITOR-1e1e2e?style=for-the-badge&logo=waze&logoColor=00FF41)](https://wazeeditor.eu.org)
-[![WazeDepot](https://img.shields.io/badge/WAZEDEPOT-1e1e2e?style=for-the-badge&logo=cloudflare&logoColor=22D3EE)](https://depot.wazeeditor.eu.org)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/louismartignon/)
-[![Waze](https://img.shields.io/badge/WAZE_L3-1e1e2e?style=for-the-badge&logo=waze&logoColor=00FF41)](https://www.waze.com/fr/user/editor/LouisMrtg)
-[![Email](https://img.shields.io/badge/EMAIL-1e1e2e?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:contact@lm.fr.eu.org)
-
-</div>
-
-<br>
-
-## `> whoami`
-
-```
-CPGE PTSI — Lycée Jules Renard, Nevers, France
-Développement full-stack · Cybersécurité · Infrastructure réseau
-```
-
-<br>
-
-## `> stack --list`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,threejs,nodejs,python,php,firebase,supabase,docker,aws,gcp,git,vercel,bash&theme=dark&perline=8" alt="Stack" />
-
-</div>
-
-<br>
-
-## `> projects --all`
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🎟️ Plateforme de billetterie
-**Bal de fin d'année**
-
-Paiement sécurisé (chiffrement, 3D Secure) · automatisation comptable temps réel · envoi automatique des billets via EmailJS/Brevo.
-
-![React](https://img.shields.io/badge/React-1e1e2e?style=flat-square&logo=react&logoColor=00FF41)
-![Sécurité](https://img.shields.io/badge/3D_Secure-1e1e2e?style=flat-square&logo=shieldcheck&logoColor=22D3EE)
-
-</td>
-<td width="50%" valign="top">
-
-### 🚗 Garage Renault Berger
-**Refonte digitale complète**
-
-Architecture Firebase · dashboard admin CRUD · modèle 3D interactif · SEO/RGPD.
-→ [berger.lm.fr.eu.org](https://berger.lm.fr.eu.org/)
-
-![Firebase](https://img.shields.io/badge/Firebase-1e1e2e?style=flat-square&logo=firebase&logoColor=00FF41)
-![JS](https://img.shields.io/badge/JavaScript_ES6+-1e1e2e?style=flat-square&logo=javascript&logoColor=22D3EE)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🩹 Cica Tracker
-**PWA de suivi médical personnel**
-
-Calendrier heatmap · graphiques · export PDF/TXT · notifications push · accès authentifié.
-
-![Next.js](https://img.shields.io/badge/Next.js_14-1e1e2e?style=flat-square&logo=nextdotjs&logoColor=00FF41)
-![Supabase](https://img.shields.io/badge/Supabase-1e1e2e?style=flat-square&logo=supabase&logoColor=22D3EE)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗺️ Tour de France & TNM 2026
-**Édition cartographique Waze — 600 km sécurisés**
-
-Membre officiel de l'équipe d'édition Tour de France 2026 · responsable exclusif des fermetures sur 5 étapes du TNM · gestion de crise temps réel.
-
-![Waze](https://img.shields.io/badge/Waze_Map_Editor-1e1e2e?style=flat-square&logo=waze&logoColor=00FF41)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 Campagne municipale — Guérigny
-**25 capsules vidéo, de A à Z**
-
-Tournage · montage · étalonnage couleur · restauration audio.
-
-![DaVinci](https://img.shields.io/badge/DaVinci_Resolve-1e1e2e?style=flat-square&logo=davinciresolve&logoColor=22D3EE)
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 Portfolio personnel
-**[lm.fr.eu.org](https://lm.fr.eu.org)**
-
-Design bento sombre · assistant virtuel maison · stack SEO/AI-discoverability complète (JSON-LD, sitemap, llms.txt).
-
-![React](https://img.shields.io/badge/React-1e1e2e?style=flat-square&logo=react&logoColor=00FF41)
-![Framer](https://img.shields.io/badge/Framer_Motion-1e1e2e?style=flat-square&logo=framer&logoColor=22D3EE)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 WazeEditor — Bourgogne-Franche-Comté
-**Portail communautaire & ressources cartographiques**
-
-Conception, développement et administration complète · outils éditeurs WME, suivi des territoires (Nièvre, Cher) et informations routières.
-→ [wazeeditor.eu.org](https://wazeeditor.eu.org/)
-
-![Waze](https://img.shields.io/badge/Waze_Editor-1e1e2e?style=flat-square&logo=waze&logoColor=00FF41)
-![Vercel](https://img.shields.io/badge/Vercel-1e1e2e?style=flat-square&logo=vercel&logoColor=22D3EE)
-
-</td>
-<td width="50%" valign="top">
-
-### 📂 WazeDepot
-**Plateforme de dépôt de pièces & suivi de dossiers**
-
-Architecture serverless complète · dépôt sécurisé de justificatifs (Turnstile, R2, D1) · suivi sans compte · console d'administration et supervision temps réel.
-→ [depot.wazeeditor.eu.org](https://depot.wazeeditor.eu.org/)
-
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-1e1e2e?style=flat-square&logo=cloudflare&logoColor=00FF41)
-![Sécurité](https://img.shields.io/badge/Turnstile_&_R2-1e1e2e?style=flat-square&logo=shieldcheck&logoColor=22D3EE)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## `> map --contributions`
-
-<div align="center">
-
-| | Waze | Google Maps |
-|:---:|:---:|:---:|
-| Niveau | Area Manager (L3) | Local Guide (niv. 6) |
-| Depuis | Oct. 2025 | Mars 2016 |
-| Volume | 37 500+ modifications | 2 277 pts · 66 avis · 55 photos |
-
-</div>
-
-<br>
-
-## `> stats --github`
-<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=louismrtg&show_icons=true&theme=dark&hide_border=true&bg_color=1e1e2e&title_color=00FF41&icon_color=22D3EE&text_color=cdd6f4" />
-  <img src="https://github-readme-stats.vercel.app/api?username=louismrtg&show_icons=true&theme=dark&hide_border=true&bg_color=1e1e2e&title_color=00FF41&icon_color=22D3EE&text_color=cdd6f4" alt="Stats GitHub" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Louis Martignon — Full-Stack Engineering, Web Security, Infrastructure" src="./assets/hero-dark.svg" width="100%" />
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=louismrtg&layout=compact&theme=dark&hide_border=true&bg_color=1e1e2e&title_color=00FF41&text_color=cdd6f4" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=louismrtg&layout=compact&theme=dark&hide_border=true&bg_color=1e1e2e&title_color=00FF41&text_color=cdd6f4" alt="Top langages" />
-</picture>
+
 <br><br>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE)](https://lm.fr.eu.org)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/louismartignon/)
+[![WazeEditor](https://img.shields.io/badge/WAZEEDITOR-0d1117?style=for-the-badge&logo=waze&logoColor=00FF41)](https://wazeeditor.eu.org)
+[![WazeDepot](https://img.shields.io/badge/WAZEDEPOT-0d1117?style=for-the-badge&logo=cloudflare&logoColor=22D3EE)](https://depot.wazeeditor.eu.org)
+[![Waze L3](https://img.shields.io/badge/WAZE_L3-0d1117?style=for-the-badge&logo=waze&logoColor=00FF41)](https://www.waze.com/fr/user/editor/LouisMrtg)
+[![Email](https://img.shields.io/badge/CONTACT-0d1117?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:contact@lm.fr.eu.org)
+
+</div>
+
+<br>
+
+## `> security`
+
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/louismrtg/louismrtg/blob/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/louismrtg/louismrtg/blob/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake" src="https://github.com/louismrtg/louismrtg/blob/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/security-advisory-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/security-advisory-light.svg" />
+  <img alt="Divulgation responsable Décembre 2026 — Exposition fortuite de +17 000 contacts via endpoint non authentifié (Vercel) — Rapport technique, notification éditeur et escalade Trust & Safety jusqu'à remédiation complète" src="./assets/security-advisory-dark.svg" width="100%" />
 </picture>
 </div>
+
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+## `> projects`
+
+| Projet | Périmètre technique | Stack |
+|:---|:---|:---|
+| **[WazeDepot](https://depot.wazeeditor.eu.org/)** | Plateforme serverless de dépôt sécurisé de pièces, suivi sans compte et console d'administration temps réel | `Cloudflare Workers` `R2` `D1` `Turnstile` |
+| **[WazeEditor](https://wazeeditor.eu.org/)** | Portail communautaire Bourgogne-Franche-Comté, outils éditeurs WME et suivi territorial (Nièvre, Cher) | `Web` `Vercel` |
+| **[Garage Renault Berger](https://berger.lm.fr.eu.org/)** | Refonte digitale complète, dashboard admin CRUD, modèle 3D interactif, conformité SEO/RGPD | `Firebase` `JS ES6+` |
+| **[Portfolio](https://lm.fr.eu.org)** | Interface bento sombre, assistant virtuel maison, SEO & AI-discoverability (`JSON-LD`, `sitemap`, `llms.txt`) | `React` `Framer Motion` |
+| **Cica Tracker** | PWA de suivi médical authentifiée : calendrier heatmap, graphiques, export PDF/TXT, notifications push | `Next.js 14` `Supabase` |
+| **Billetterie (Bal)** | Paiement sécurisé 3D Secure, automatisation comptable temps réel, envoi automatique des billets | `React` `EmailJS` `Brevo` |
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+## `> stack`
+
+| Domaine | Technologies |
+|:---|:---|
+| **Frontend** | `React` · `TypeScript` · `Next.js` · `Tailwind CSS` · `Three.js` |
+| **Backend & Data** | `Node.js` · `Python` · `PHP` · `Cloudflare Workers / D1 / R2` · `Supabase` · `Firebase` |
+| **Infra & Ops** | `Docker` · `AWS` · `GCP` · `Vercel` · `Git` · `Bash` |
+
+<br>
+
+## `> cartography`
+
+| Plateforme | Rôle & Volume |
+|:---|:---|
+| **[Waze](https://www.waze.com/fr/user/editor/LouisMrtg)** | Area Manager (L3) depuis oct. 2025 · **37 500+ modifications** · Équipe officielle **Tour de France 2026** & responsable exclusif des fermetures sur 5 étapes du **TNM** (600 km sécurisés) |
+| **Google Maps** | Local Guide niv. 6 depuis mars 2016 · 2 277 pts · 66 avis · 55 photos |
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+## `> activity --3d`
+
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/louismrtg/louismrtg/output/profile-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/louismrtg/louismrtg/output/profile-3d-light.svg" />
+  <img alt="Graphe de contributions GitHub en 3D isométrique" src="https://raw.githubusercontent.com/louismrtg/louismrtg/output/profile-3d-dark.svg" width="100%" />
+</picture>
+
+<details>
+<summary><code>contribution-snake.svg</code></summary>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/louismrtg/louismrtg/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/louismrtg/louismrtg/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/louismrtg/louismrtg/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+</details>
+
+<br>
 
 **[contact@lm.fr.eu.org](mailto:contact@lm.fr.eu.org)**
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 10" width="880" height="10" role="presentation">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d0d7de" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#d0d7de" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#d0d7de" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#d0d7de" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="photon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes glide {
+        0% { transform: translateX(-160px); }
+        100% { transform: translateX(920px); }
+      }
+      .beam { animation: glide 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="4.5" width="880" height="1" fill="url(#lineBase)"/>
+  <rect class="beam" x="0" y="4" width="140" height="2" rx="1" fill="url(#photon)"/>
+</svg>

@@ -1,8 +1,13 @@
-name: Generate Snake Animation
+name: Generate Profile 3D & Snake
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
   schedule:
-    - cron: "0 3 * * *"   
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 jobs:
@@ -12,13 +17,27 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Génère l'animation
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Génère le Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: louismrtg
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Génère le graphe de contributions 3D isométrique
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: louismrtg
+
+      - name: Copie les SVG 3D dans dist
+        run: |
+          cp profile-3d-contrib/profile-night-green.svg dist/profile-3d-dark.svg
+          cp profile-3d-contrib/profile-green-animate.svg dist/profile-3d-light.svg
 
       - name: Publie sur la branche output
         uses: crazy-max/ghaction-github-pages@v4
