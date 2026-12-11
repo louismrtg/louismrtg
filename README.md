@@ -21,13 +21,9 @@
 
 ## `> security`
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/security-advisory-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/security-advisory-light.svg" />
-  <img alt="Divulgation responsable Décembre 2026 — Exposition fortuite de +17 000 contacts via endpoint non authentifié (Vercel) — Rapport technique, notification éditeur et escalade Trust & Safety jusqu'à remédiation complète" src="./assets/security-advisory-dark.svg" width="100%" />
-</picture>
-</div>
+| Date | Type | Périmètre & Impact | Démarche | Statut |
+|:---|:---|:---|:---|:---:|
+| **Déc. 2026** | Divulgation responsable *(Web / PII)* | Exposition fortuite de **+17 000 contacts** via un endpoint non authentifié (application hébergée sur Vercel) | Rapport technique, notification confidentielle de l'éditeur, puis escalade Trust & Safety jusqu'à correction complète | `Remédiée` |
 
 <br>
 

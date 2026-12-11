@@ -7,9 +7,9 @@
       <stop offset="100%" stop-color="#d0d7de" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="photon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0891b2" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#059669" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
     <style>
       @keyframes glide {
